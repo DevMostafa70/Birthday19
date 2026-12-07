@@ -1,0 +1,25 @@
+{
+  "name": "aroti-chapter-19",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "^20.19.0 || >=22.12.0" },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "playwright test"
+  },
+  "dependencies": {
+    "@fontsource-variable/alexandria": "^5.2.0",
+    "@fontsource-variable/playfair-display": "^5.2.0",
+    "animejs": "^4.2.0",
+    "canvas-confetti": "^1.9.3"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@tailwindcss/vite": "^4.1.0",
+    "tailwindcss": "^4.1.0",
+    "vite": "^7.3.0"
+  }
+}
