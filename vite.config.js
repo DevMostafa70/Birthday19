@@ -24,8 +24,7 @@ const localAssets = Object.fromEntries(
 );
 
 export default defineConfig({
-  base: './',
-
+base: '/Birthday19/',
   plugins: [tailwindcss()],
 
   define: {
